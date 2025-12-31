@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人作品集 - 首頁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">My Portfolio</h1>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link active">首頁</a>
+                    <a href="about.html" class="nav-link">關於</a>
+                    <a href="projects.html" class="nav-link">專案</a>
+                    <a href="blog.html" class="nav-link">部落格</a>
+                </nav>
+                <button id="darkModeToggle" class="dark-mode-btn" title="切換深色模式">
+                    🌙
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>歡迎來到我的作品集</h2>
+                <p>我是一位全棧開發工程師，專門於 Web 應用開發</p>
+                <a href="projects.html" class="btn btn-primary">查看我的作品</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">關於我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        我有 5+ 年的 Web 開發經驗，擅長使用 HTML、CSS、JavaScript 以及現代框架如 React 和 Vue。
+                        我熱衷於創建美觀、高效能的用戶界面，以及編寫乾淨、可維護的代碼。
+                    </p>
+                    <p>
+                        在我的職業生涯中，我完成了超過 50 個項目，與多個團隊合作，並不斷學習新技術。
+                        我相信持續改進和追求卓越的品質是成功的關鍵。
+                    </p>
+                </div>
+                <div class="skills">
+                    <h3>技能</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="featured-projects">
+        <div class="container">
+            <h2 class="section-title">精選專案</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="project-info">
+                        <h3>電商平台</h3>
+                        <p>使用 React 和 Node.js 開發的完整電商解決方案，包含購物車、支付整合和用戶管理。</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <a href="project-details.html?id=1" class="project-link">詳細資訊 →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="project-info">
+                        <h3>任務管理應用</h3>
+                        <p>功能豐富的任務管理工具，支援協作、截止日期提醒和進度追蹤。</p>
+                        <div class="project-tags">
+                            <span>Vue.js</span>
+                            <span>Firebase</span>
+                            <span>PWA</span>
+                        </div>
+                        <a href="project-details.html?id=2" class="project-link">詳細資訊 →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="project-info">
+                        <h3>天氣應用</h3>
+                        <p>實時天氣查詢應用，集成天氣 API，提供準確的天氣預報和空氣質量資訊。</p>
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>API</span>
+                            <span>Responsive</span>
+                        </div>
+                        <a href="project-details.html?id=3" class="project-link">詳細資訊 →</a>
+                    </div>
+                </article>
+            </div>
+            <div class="view-all">
+                <a href="projects.html" class="btn btn-secondary">查看所有專案</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title">聯絡我</h2>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">名字</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">電郵</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">訊息</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">發送訊息</button>
+                </form>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="GitHub">GitHub</a>
+                    <a href="#" class="social-link" title="LinkedIn">LinkedIn</a>
+                    <a href="#" class="social-link" title="Twitter">Twitter</a>
+                    <a href="#" class="social-link" title="Email">Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. 版權所有。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

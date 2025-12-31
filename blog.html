@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>部落格 - 個人作品集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">My Portfolio</h1>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">首頁</a>
+                    <a href="about.html" class="nav-link">關於</a>
+                    <a href="projects.html" class="nav-link">專案</a>
+                    <a href="blog.html" class="nav-link active">部落格</a>
+                </nav>
+                <button id="darkModeToggle" class="dark-mode-btn" title="切換深色模式">
+                    🌙
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <div class="container">
+            <h1>技術部落格</h1>
+            <p>分享我的開發經驗和技術見解</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">2024 年 12 月 25 日</span>
+                            <span class="blog-category">React</span>
+                        </div>
+                        <h3><a href="#">React 18 新特性深度解析</a></h3>
+                        <p>
+                            探索 React 18 帶來的激動人心的新特性，包括 Concurrent Rendering、
+                            Automatic Batching 和 Suspense 等。我們來看看這些特性如何改進應用性能。
+                        </p>
+                        <div class="blog-footer">
+                            <span class="read-time">⏱️ 8 分鐘閱讀</span>
+                            <a href="#" class="read-more">繼續閱讀 →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">2024 年 12 月 18 日</span>
+                            <span class="blog-category">Web Performance</span>
+                        </div>
+                        <h3><a href="#">網頁性能優化完全指南</a></h3>
+                        <p>
+                            在這篇文章中，我分享了我多年來積累的 Web 性能優化經驗。
+                            從圖片優化到代碼分割，再到 CDN 配置，涵蓋了所有重要的方面。
+                        </p>
+                        <div class="blog-footer">
+                            <span class="read-time">⏱️ 12 分鐘閱讀</span>
+                            <a href="#" class="read-more">繼續閱讀 →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">2024 年 12 月 10 日</span>
+                            <span class="blog-category">JavaScript</span>
+                        </div>
+                        <h3><a href="#">掌握 JavaScript Promise 和 Async/Await</a></h3>
+                        <p>
+                            深入理解 JavaScript 的異步編程。本文詳細講解 Promise 的工作原理，
+                            以及如何使用 Async/Await 寫出更簡潔、易讀的非同步代碼。
+                        </p>
+                        <div class="blog-footer">
+                            <span class="read-time">⏱️ 10 分鐘閱讀</span>
+                            <a href="#" class="read-more">繼續閱讀 →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">2024 年 12 月 1 日</span>
+                            <span class="blog-category">CSS</span>
+                        </div>
+                        <h3><a href="#">CSS Grid 和 Flexbox 的完整對比</a></h3>
+                        <p>
+                            CSS Grid 和 Flexbox 都是現代 CSS 的強大工具，但它們的用途不同。
+                            在這篇文章中，我比較了兩者的優缺點，並提供了實用的使用建議。
+                        </p>
+                        <div class="blog-footer">
+                            <span class="read-time">⏱️ 9 分鐘閱讀</span>
+                            <a href="#" class="read-more">繼續閱讀 →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">2024 年 11 月 24 日</span>
+                            <span class="blog-category">DevTools</span>
+                        </div>
+                        <h3><a href="#">DevTools 高級調試技巧</a></h3>
+                        <p>
+                            瀏覽器 DevTools 是每個開發者的必備工具。本文介紹了一些不為人知的高級技巧，
+                            可以大大提高你的調試效率和代碼質量。
+                        </p>
+                        <div class="blog-footer">
+                            <span class="read-time">⏱️ 7 分鐘閱讀</span>
+                            <a href="#" class="read-more">繼續閱讀 →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);"></div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">2024 年 11 月 15 日</span>
+                            <span class="blog-category">Best Practices</span>
+                        </div>
+                        <h3><a href="#">寫出可維護代碼的最佳實踐</a></h3>
+                        <p>
+                            代碼不僅要能工作，還要易於維護和理解。在這篇文章中，
+                            我分享了多年來總結的代碼組織、命名和文檔的最佳實踐。
+                        </p>
+                        <div class="blog-footer">
+                            <span class="read-time">⏱️ 11 分鐘閱讀</span>
+                            <a href="#" class="read-more">繼續閱讀 →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <a href="#" class="pagination-link">上一頁</a>
+                <a href="#" class="pagination-link active">1</a>
+                <a href="#" class="pagination-link">2</a>
+                <a href="#" class="pagination-link">3</a>
+                <a href="#" class="pagination-link">下一頁</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>訂閱電子報</h2>
+            <p>獲取最新的技術文章和開發建議</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="輸入您的電郵地址" required>
+                <button type="submit" class="btn btn-primary">訂閱</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. 版權所有。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

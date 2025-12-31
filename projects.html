@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的專案 - 個人作品集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">My Portfolio</h1>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">首頁</a>
+                    <a href="about.html" class="nav-link">關於</a>
+                    <a href="projects.html" class="nav-link active">專案</a>
+                    <a href="blog.html" class="nav-link">部落格</a>
+                </nav>
+                <button id="darkModeToggle" class="dark-mode-btn" title="切換深色模式">
+                    🌙
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <div class="container">
+            <h1>我的專案</h1>
+            <p>探索我的優秀作品和技術實踐</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="projects-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="react">React</button>
+                <button class="filter-btn" data-filter="vue">Vue.js</button>
+                <button class="filter-btn" data-filter="nodejs">Node.js</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" data-category="react">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="project-info">
+                        <h3>電商平台</h3>
+                        <p>使用 React 和 Node.js 開發的完整電商解決方案</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-date">2023 年 6 月</span>
+                        </div>
+                        <a href="#" class="project-link btn btn-small">查看詳情</a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-category="vue">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="project-info">
+                        <h3>任務管理應用</h3>
+                        <p>功能豐富的任務管理工具，支援協作和實時更新</p>
+                        <div class="project-tags">
+                            <span>Vue.js</span>
+                            <span>Firebase</span>
+                            <span>PWA</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-date">2023 年 4 月</span>
+                        </div>
+                        <a href="#" class="project-link btn btn-small">查看詳情</a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-category="react">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="project-info">
+                        <h3>天氣應用</h3>
+                        <p>實時天氣查詢應用，集成多個天氣 API</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>API</span>
+                            <span>Responsive</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-date">2023 年 2 月</span>
+                        </div>
+                        <a href="#" class="project-link btn btn-small">查看詳情</a>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" data-category="nodejs">
+                    <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <div class="project-info">
+                        <h3>API 服務</h3>
+                        <p>高性能 RESTful API 服務，用於多個前端應用</p>
+                        <div class="project-tags">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-date">2022 年 12 月</span>
+                        </div>
+                        <a href="#" class="project-link btn btn-small">查看詳情</a>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card" data-category="vue">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    <div class="project-info">
+                        <h3>部落格平台</h3>
+                        <p>現代化的個人部落格平台，支援 Markdown 和評論</p>
+                        <div class="project-tags">
+                            <span>Vue.js</span>
+                            <span>Nuxt</span>
+                            <span>Static</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-date">2022 年 10 月</span>
+                        </div>
+                        <a href="#" class="project-link btn btn-small">查看詳情</a>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card" data-category="react">
+                    <div class="project-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);"></div>
+                    <div class="project-info">
+                        <h3>協作設計工具</h3>
+                        <p>實時協作的在線設計工具，支援多用戶編輯</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>WebSocket</span>
+                            <span>Canvas</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-date">2022 年 8 月</span>
+                        </div>
+                        <a href="#" class="project-link btn btn-small">查看詳情</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>有興趣合作嗎？</h2>
+            <p>如果您對我的作品感興趣或有項目需要協助，歡迎聯絡我。</p>
+            <a href="index.html#contact" class="btn btn-primary">獲取聯絡方式</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. 版權所有。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
